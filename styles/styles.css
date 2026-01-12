@@ -453,7 +453,7 @@ h4 {
 
 .workflow-step.accordion-step .step-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   padding: 1.5rem 2rem;
   cursor: pointer;
@@ -503,10 +503,21 @@ h4 {
   padding: 0 2rem 1.5rem 2rem;
 }
 
+.workflow-step.accordion-step[data-step="1"].active .step-content,
+.workflow-step.accordion-step[data-step="2"].active .step-content {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
 .step-description {
   color: #4a5568;
   line-height: 1.6;
   margin-bottom: 1.5rem;
+}
+
+.workflow-step.accordion-step .step-header .step-description {
+  margin-left: 1rem;
+  margin-bottom: 0;
 }
 
 .step-screenshot {

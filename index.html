@@ -428,19 +428,133 @@
             <div class="workflow-steps">
               <div class="workflow-step accordion-step active" data-step="1">
                 <div class="step-header">
-                  <div class="step-title">Step 1: Import Submittable CSV</div>
+                  <div class="step-title">Connecting Firebase to Google Apps Script (One-time Setup)</div>
                   <span class="step-indicator">1</span>
                 </div>
                 <div class="step-content">
-                  <div class="step-description">
-                    Copy the Submittable CSV onto Google Sheets. Firebase should
-                    be connected to Google Sheets to match and validate the
-                    Boston Family Days ID.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="images/Screenshot_1.png"
-                      alt="Step 10 Screenshot" />
+                  <div class="workflow-steps">
+                    <div class="workflow-step accordion-step active" data-step="1.1">
+                      <div class="step-header">
+                        <span class="step-indicator">1</span>
+                        <div class="step-description">
+                          <strong>Step 1: Go to the Google Cloud Console</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.2">
+                      <div class="step-header">
+                        <span class="step-indicator">2</span>
+                        <div class="step-description">
+                          <strong>Step 2: Click 'Select a Project'</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/1.png"
+                            alt="Step 2 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.3">
+                      <div class="step-header">
+                        <span class="step-indicator">3</span>
+                        <div class="step-description">
+                          <strong>Step 3: Select the Firebase data for Boston Family Days</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/2.png"
+                            alt="Step 3 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.4">
+                      <div class="step-header">
+                        <span class="step-indicator">4</span>
+                        <div class="step-description">
+                          <strong>Step 4: Under "Quick Access" on the Welcome page, select the "IAM & Admin" folder</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/3.png"
+                            alt="Step 4 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.5">
+                      <div class="step-header">
+                        <span class="step-indicator">5</span>
+                        <div class="step-description">
+                          <strong>Step 5: Select the Service Accounts tab on the left-hand side of the screen</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/4.png"
+                            alt="Step 5 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.6">
+                      <div class="step-header">
+                        <span class="step-indicator">6</span>
+                        <div class="step-description">
+                          <strong>Step 6: In the Service Account tab, click on "+ Create service account" and fill in the Service account details</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/5.png"
+                            alt="Step 6 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.7">
+                      <div class="step-header">
+                        <span class="step-indicator">7</span>
+                        <div class="step-description">
+                          <strong>Step 7: Under Permissions, in the "Select a role" dropdown, select "Cloud Datastore User"</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/6.png"
+                            alt="Step 7 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="workflow-step accordion-step" data-step="1.8">
+                      <div class="step-header">
+                        <span class="step-indicator">8</span>
+                        <div class="step-description">
+                          <strong>Step 8: Click "Done." The last section, "Principals with access," is optional</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/7.png"
+                            alt="Step 8 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
                   </div>
                   <button class="done-btn">Done</button>
                 </div>
@@ -448,133 +562,117 @@
 
               <div class="workflow-step accordion-step" data-step="2">
                 <div class="step-header">
-                  <div class="step-title">Step 2: Generate Validated Sheet</div>
+                  <div class="step-title">Running the Lottery System on Google Apps Script</div>
                   <span class="step-indicator">2</span>
                 </div>
                 <div class="step-content">
-                  <div class="step-description">
-                    Generate a new Google Sheet that only includes registrants
-                    with a valid Boston Family Days ID.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+11"
-                      alt="Step 11 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                  <div class="workflow-steps">
+                    <div class="workflow-step accordion-step active" data-step="2.1">
+                      <div class="step-header">
+                        <span class="step-indicator">1</span>
+                        <div class="step-description">
+                          <strong>Step 1: Paste the Submittable CSV into Google Sheets under the "Applications" sheet.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="3">
-                <div class="step-header">
-                  <div class="step-title">Step 3: Create Config Data</div>
-                  <span class="step-indicator">3</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    Create config data by extracting events from the submission.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+12"
-                      alt="Step 12 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                    <div class="workflow-step accordion-step" data-step="2.2">
+                      <div class="step-header">
+                        <span class="step-indicator">2</span>
+                        <div class="step-description">
+                          <strong>Step 2: Go to the "Firebase Validation" tab and select "Application → Validate IDs and Consolidate".</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S2L.png"
+                            alt="Step 2 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="4">
-                <div class="step-header">
-                  <div class="step-title">Step 4: Manual Input</div>
-                  <span class="step-indicator">4</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    Manually input the number of available tickets per
-                    performance and the signup links that will be sent to each
-                    winner.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+13"
-                      alt="Step 13 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                    <div class="workflow-step accordion-step" data-step="2.3">
+                      <div class="step-header">
+                        <span class="step-indicator">3</span>
+                        <div class="step-description">
+                          <strong>Step 3: Go to the "Lottery" tab and click on "1) make Config," which extracts events from the submission and creates a Config sheet</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S3L.png"
+                            alt="Step 3 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="5">
-                <div class="step-header">
-                  <div class="step-title">Step 5: Run Lottery System</div>
-                  <span class="step-indicator">5</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    Run the lottery system by considering registrants' first
-                    choices.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+14"
-                      alt="Step 14 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                    <div class="workflow-step accordion-step" data-step="2.4">
+                      <div class="step-header">
+                        <span class="step-indicator">4</span>
+                        <div class="step-description">
+                          <strong>Step 4: Manually input the number of available tickets per performance and the signup links that will be sent to each winner</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S4L.png"
+                            alt="Step 4 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="6">
-                <div class="step-header">
-                  <div class="step-title">Step 6: Random Winner Selection</div>
-                  <span class="step-indicator">6</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    The lottery system randomly selects winners for each
-                    performance, weighted by pastWins.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+15"
-                      alt="Step 15 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                    <div class="workflow-step accordion-step" data-step="2.5">
+                      <div class="step-header">
+                        <span class="step-indicator">5</span>
+                        <div class="step-description">
+                          <strong>Step 5: Under the Lottery tab, click on "2) Lottery (weighted by pastWins)" to run the lottery system with registrants' first choices.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S5L.png"
+                            alt="Step 5 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="7">
-                <div class="step-header">
-                  <div class="step-title">Step 7: Generate Winner List</div>
-                  <span class="step-indicator">7</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    Google Apps Script creates a list of winners.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+16"
-                      alt="Step 16 Screenshot" />
-                  </div>
-                  <button class="done-btn">Done</button>
-                </div>
-              </div>
+                    <div class="workflow-step accordion-step" data-step="2.6">
+                      <div class="step-header">
+                        <span class="step-indicator">6</span>
+                        <div class="step-description">
+                          <strong>Step 6: *For the demonstration/testing, please replace the top 1-2 emails with your own.*</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S6L.png"
+                            alt="Step 6 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="workflow-step accordion-step" data-step="8">
-                <div class="step-header">
-                  <div class="step-title">
-                    Step 8: Automated Email Notification
-                  </div>
-                  <span class="step-indicator">8</span>
-                </div>
-                <div class="step-content">
-                  <div class="step-description">
-                    Google Apps Script sends notification emails to winners
-                    automatically.
-                  </div>
-                  <div class="step-screenshot">
-                    <img
-                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+17"
-                      alt="Step 17 Screenshot" />
+                    <div class="workflow-step accordion-step" data-step="2.7">
+                      <div class="step-header">
+                        <span class="step-indicator">7</span>
+                        <div class="step-description">
+                          <strong>Step 7: Click on "3) Send Emails to Winners" to automatically send notification emails to winners with the signup link attached.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img
+                            src="images/S7L.png"
+                            alt="Step 7 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
                   </div>
                   <button class="done-btn">Done</button>
                 </div>
