@@ -1,10 +1,724 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Demo Website</title>
-    </head>
-    <body>
-        <h1>Our Demonstration Website</h1>
-        <a href='our-team/index.html'>Learn more about our team</a>
-    </body>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boston Family Days - Program Manual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div class="demo-banner">HKS Student Demo Project</div>
+    <!-- City of Boston Official Header -->
+    <header class="boston-header">
+      <!-- <div class="boston-top-bar">
+        <div class="boston-top-content">
+          <div class="boston-city-name">
+            <span class="city-text">CITY of</span>
+            <span class="boston-text">BOSTON</span>
+          </div>
+          <div class="boston-official-text">
+            An official website of the City of Boston.
+            <a href="#" class="official-link">Here's how you know</a>
+            <span class="chevron">▼</span>
+          </div>
+        </div> -->
+      </div>
+      <nav class="boston-nav">
+        <div class="boston-nav-content">
+          <div class="boston-logo">
+            <span class="city-text">CITY of</span>
+            <span class="boston-text">BOSTON</span>
+          </div>
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="overview">Overview</button>
+            <button class="tab-btn" data-tab="eligibility">Eligibility</button>
+            <button class="tab-btn" data-tab="institutions">Institutions</button>
+            <button class="tab-btn" data-tab="presale">Presale Cycle</button>
+            <button class="tab-btn" data-tab="proposed">Proposed Changes</button>
+            <button class="tab-btn" data-tab="workflow">Workflow</button>
+            <button class="tab-btn" data-tab="equity">Equity</button>
+            <button class="tab-btn" data-tab="support">Support</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="container">
+      <!-- Tab Panels -->
+      <div class="tabs-content">
+        <section id="overview" class="section tab-panel active">
+          <section class="hero">
+            <div class="hero-content">
+              <div class="hero-badge">City of Boston Internal Documentation</div>
+              <h1>Boston Family Days<br />Program Manual</h1>
+              <p class="hero-description">
+                This manual details the current workflow for Boston Family Days'
+                Presale Cycle and proposes replacing certain external tools with
+                Google Apps Script to further automate the presale system.
+              </p>
+            </div>
+          </section>
+
+          <div class="section-header">
+            <div class="section-number">01</div>
+            <h2>Program Overview</h2>
+          </div>
+
+          <div class="card">
+            <p style="margin-bottom: 1.5rem">
+              <strong>Intended Reader:</strong> Any internal staff from the City
+              of Boston who is or will be involved in the Boston Family Days
+              initiative.
+            </p>
+            <a href="#" class="external-link">
+              Official website linked here →
+            </a>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-item">
+              <div class="info-label">Cycle Timeframe</div>
+              <div class="info-value">
+                1st and 2nd Sundays of each month<br />(Select performance dates
+                available)
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-label">Eligible Age Range</div>
+              <div class="info-value">
+                Ages 3-20, school-aged children<br />(Grades K-12 or Boston
+                Pre-K)
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-label">Tickets Per Family</div>
+              <div class="info-value">
+                1-3 tickets allowed<br />(1 child + up to 2 family members)
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="eligibility" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">02</div>
+            <h2>Registrant Eligibility</h2>
+          </div>
+
+          <div class="card">
+            <h3>Eligible Neighborhoods</h3>
+            <div class="institution-list">
+              <div class="institution-item">Allston/Brighton</div>
+              <div class="institution-item">Back Bay/Beacon Hill</div>
+              <div class="institution-item">Central Boston</div>
+              <div class="institution-item">Charlestown</div>
+              <div class="institution-item">Dorchester</div>
+              <div class="institution-item">East Boston</div>
+              <div class="institution-item">Fenway/Kenmore</div>
+              <div class="institution-item">Hyde Park</div>
+              <div class="institution-item">Jamaica Plain</div>
+              <div class="institution-item">Mattapan</div>
+              <div class="institution-item">Roslindale</div>
+              <div class="institution-item">Roxbury</div>
+              <div class="institution-item">South Boston</div>
+              <div class="institution-item">South End</div>
+              <div class="institution-item">West Roxbury</div>
+            </div>
+
+            <h3>Eligible Affiliations</h3>
+            <ul>
+              <li>Boston Public Schools</li>
+              <li>Independent Boston charter schools</li>
+              <li>METCO programs</li>
+              <li>Boston-based parochial and independent schools</li>
+              <li>Home school programs</li>
+              <li>
+                Private schools outside Boston (as long as the student lives in
+                Boston)
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="institutions" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">03</div>
+            <h2>Participating Institutions</h2>
+          </div>
+
+          <div class="card">
+            <h3>1st and 2nd Sunday of Each Month</h3>
+            <div class="institution-list">
+              <div class="institution-item">Boston's Children's Museum</div>
+              <div class="institution-item">Franklin Park Zoo</div>
+              <div class="institution-item">Institute of Contemporary Art</div>
+              <div class="institution-item">
+                Isabella Stewart Gardner Museum
+              </div>
+              <div class="institution-item">
+                John F. Kennedy Presidential Library and Museum
+              </div>
+              <div class="institution-item">MassArt Art Museum</div>
+              <div class="institution-item">
+                The Museum of African American History
+              </div>
+              <div class="institution-item">Museum of Fine Arts</div>
+              <div class="institution-item">Museum of Science</div>
+              <div class="institution-item">New England Aquarium</div>
+              <div class="institution-item">Old North Illuminated</div>
+              <div class="institution-item">Paul Revere House</div>
+              <div class="institution-item">
+                Revolutionary Spaces: Old State House & Old South Meeting House
+              </div>
+              <div class="institution-item">USS Constitution Museum</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Performance Venues</h3>
+            <div class="institution-list">
+              <div class="institution-item">
+                American Repertory Theater (A.R.T.)
+              </div>
+              <div class="institution-item">Arts Emerson</div>
+              <div class="institution-item">Berklee College of Music</div>
+              <div class="institution-item">Boch Center</div>
+              <div class="institution-item">Boston Ballet</div>
+              <div class="institution-item">Boston Lyric Opera</div>
+              <div class="institution-item">Boston Symphony Orchestra</div>
+              <div class="institution-item">The Huntington</div>
+              <div class="institution-item">Wheelock Family Theater</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="presale" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">04</div>
+            <h2>Current Presale Cycle</h2>
+          </div>
+
+          <div class="card">
+            <h3>Before Presale Registration</h3>
+            <div class="workflow-steps">
+              <div class="workflow-step accordion-step active" data-step="1">
+                <div class="step-header">
+                  <div class="step-title">
+                    User Creates Boston Family Days ID
+                  </div>
+                  <span class="step-indicator">1</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Users create a Boston Family Days ID if they do not have a
+                    Boston Public Schools ID. Students with a Boston Public
+                    Schools ID are automatically enrolled and assigned a Boston
+                    Family Days ID.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+1"
+                      alt="Step 1 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="2">
+                <div class="step-header">
+                  <div class="step-title">Mass Email Notification</div>
+                  <span class="step-indicator">2</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Using Upaknee, city staff drafts and sends mass emails to
+                    all Boston Family Days users with a Submittable link
+                    attached for registering interest.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+2"
+                      alt="Step 2 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Presale Registration Process</h3>
+            <div class="workflow-steps">
+              <div class="workflow-step accordion-step active" data-step="1">
+                <div class="step-header">
+                  <div class="step-title">User Submits Preferences</div>
+                  <span class="step-indicator">1</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    User ranks their performance choices and submits their
+                    interest through the Submittable form.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+3"
+                      alt="Step 3 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="2">
+                <div class="step-header">
+                  <div class="step-title">Data Export and Cleaning</div>
+                  <span class="step-indicator">2</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Once the registration deadline passes, city staff closes
+                    registration and exports a CSV of registrants' data to
+                    Google Sheets to remove invalid IDs, non-Boston zipcodes,
+                    and split data by performance.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+4"
+                      alt="Step 4 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="3">
+                <div class="step-header">
+                  <div class="step-title">Randomization</div>
+                  <span class="step-indicator">3</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    City staff then uses R or R-Studio, or copies the data onto
+                    RandomPicker.com, to shuffle applicants.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+5"
+                      alt="Step 5 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="4">
+                <div class="step-header">
+                  <div class="step-title">Winner Selection</div>
+                  <span class="step-indicator">4</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    City staff then moves the randomized data onto Google Sheets
+                    again to select the winners from the top of the list, until
+                    the tickets requested add up to the capacity per
+                    performance. City staff also creates a waitlist.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+6"
+                      alt="Step 6 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="5">
+                <div class="step-header">
+                  <div class="step-title">Winner Notification</div>
+                  <span class="step-indicator">5</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    City staff copy and paste the winners' emails to notify
+                    winners that they were selected.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+7"
+                      alt="Step 7 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>After Presale Registration</h3>
+            <div class="workflow-steps">
+              <div class="workflow-step accordion-step active" data-step="1">
+                <div class="step-header">
+                  <div class="step-title">Reminder Emails</div>
+                  <span class="step-indicator">1</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    City staff sends reminder emails through Google.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+8"
+                      alt="Step 8 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="2">
+                <div class="step-header">
+                  <div class="step-title">Cancellation Management</div>
+                  <span class="step-indicator">2</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    In the event of cancellation: the user can inform the Box
+                    Office. City staff will take the first family off the
+                    waitlist and notify them of acceptance.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+9"
+                      alt="Step 9 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="proposed" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">05</div>
+            <h2>Proposed Changes</h2>
+          </div>
+
+          <div class="highlight-box">
+            <div class="highlight-title">🎯 Key Objective</div>
+            <p>
+              We propose using Google Apps Script to integrate entry validation,
+              data cleaning, applicant randomization, winner selection, and
+              winners' email notification into a single automated workflow.
+            </p>
+          </div>
+
+          <div class="video-placeholder">
+            <div class="video-text">📹 Demo Video Placeholder</div>
+            <p style="margin-top: 1rem; opacity: 0.9">
+              Loom video demonstration will be embedded here
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Automated Workflow Steps</h3>
+            <div class="workflow-steps">
+              <div class="workflow-step accordion-step active" data-step="1">
+                <div class="step-header">
+                  <div class="step-title">Step 1: Import Submittable CSV</div>
+                  <span class="step-indicator">1</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Copy the Submittable CSV onto Google Sheets. Firebase should
+                    be connected to Google Sheets to match and validate the
+                    Boston Family Days ID.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="images/Screenshot_1.png"
+                      alt="Step 10 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="2">
+                <div class="step-header">
+                  <div class="step-title">Step 2: Generate Validated Sheet</div>
+                  <span class="step-indicator">2</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Generate a new Google Sheet that only includes registrants
+                    with a valid Boston Family Days ID.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+11"
+                      alt="Step 11 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="3">
+                <div class="step-header">
+                  <div class="step-title">Step 3: Create Config Data</div>
+                  <span class="step-indicator">3</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Create config data by extracting events from the submission.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+12"
+                      alt="Step 12 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="4">
+                <div class="step-header">
+                  <div class="step-title">Step 4: Manual Input</div>
+                  <span class="step-indicator">4</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Manually input the number of available tickets per
+                    performance and the signup links that will be sent to each
+                    winner.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+13"
+                      alt="Step 13 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="5">
+                <div class="step-header">
+                  <div class="step-title">Step 5: Run Lottery System</div>
+                  <span class="step-indicator">5</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Run the lottery system by considering registrants' first
+                    choices.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+14"
+                      alt="Step 14 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="6">
+                <div class="step-header">
+                  <div class="step-title">Step 6: Random Winner Selection</div>
+                  <span class="step-indicator">6</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    The lottery system randomly selects winners for each
+                    performance, weighted by pastWins.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+15"
+                      alt="Step 15 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="7">
+                <div class="step-header">
+                  <div class="step-title">Step 7: Generate Winner List</div>
+                  <span class="step-indicator">7</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Google Apps Script creates a list of winners.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+16"
+                      alt="Step 16 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+
+              <div class="workflow-step accordion-step" data-step="8">
+                <div class="step-header">
+                  <div class="step-title">
+                    Step 8: Automated Email Notification
+                  </div>
+                  <span class="step-indicator">8</span>
+                </div>
+                <div class="step-content">
+                  <div class="step-description">
+                    Google Apps Script sends notification emails to winners
+                    automatically.
+                  </div>
+                  <div class="step-screenshot">
+                    <img
+                      src="https://via.placeholder.com/800x450/0a2540/ffffff?text=Screenshot+17"
+                      alt="Step 17 Screenshot" />
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="workflow" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">06</div>
+            <h2>Current vs. Proposed Workflow</h2>
+          </div>
+
+          <div class="comparison-table">
+            <div class="comparison-column current">
+              <h4>Current Workflow</h4>
+              <ul>
+                <li>Manual data export from Submittable</li>
+                <li>Manual data cleaning in Google Sheets</li>
+                <li>
+                  External randomization tool (R/R-Studio or RandomPicker.com)
+                </li>
+                <li>Manual winner selection in Google Sheets</li>
+                <li>Manual copy-paste for email notifications</li>
+                <li>Multiple tool transitions required</li>
+                <li>Higher risk of human error</li>
+                <li>Time-intensive process</li>
+              </ul>
+            </div>
+
+            <div class="comparison-column proposed">
+              <h4>Proposed Workflow</h4>
+              <ul>
+                <li>Automated data import via Firebase integration</li>
+                <li>Automated data validation and cleaning</li>
+                <li>Built-in randomization with Google Apps Script</li>
+                <li>Automated winner selection based on capacity</li>
+                <li>Automated email notifications</li>
+                <li>Single integrated platform</li>
+                <li>Reduced human error</li>
+                <li>Streamlined and efficient</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="equity" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">07</div>
+            <h2>Equity Considerations</h2>
+          </div>
+
+          <div class="card">
+            <div class="highlight-box">
+              <div class="highlight-title">⚖️ Fairness Priority</div>
+              <p>
+                <strong
+                  >Winners of previous cycles will be excluded from the next
+                  cycle.</strong
+                >
+              </p>
+              <p style="margin-top: 1rem">
+                This ensures that more families have the opportunity to
+                participate and that access to Boston Family Days events is
+                distributed equitably across the community.
+              </p>
+            </div>
+
+            <h3 style="margin-top: 2rem">Implementation Method</h3>
+            <p>
+              The lottery system weights selections by
+              <code
+                style="
+                  background: #f3f4f6;
+                  padding: 0.2rem 0.5rem;
+                  border-radius: 4px;
+                "
+                >pastWins</code
+              >
+              to prioritize families who have not recently won tickets,
+              promoting fair access across all eligible participants.
+            </p>
+          </div>
+        </section>
+
+        <section id="support" class="section tab-panel">
+          <div class="section-header">
+            <div class="section-number">08</div>
+            <h2>Questions & Support</h2>
+          </div>
+
+          <div class="card">
+            <p style="margin-bottom: 1.5rem">
+              For questions about this manual or the Boston Family Days program,
+              please contact your program administrator or the City of Boston
+              Digital Team.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-item">
+                <div class="info-label">Documentation Updates</div>
+                <div class="info-value">
+                  This manual will be updated as the program evolves
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-label">Technical Support</div>
+                <div class="info-value">
+                  Contact IT for Google Apps Script assistance
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-label">Program Feedback</div>
+                <div class="info-value">
+                  Submit suggestions for workflow improvements
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h3 style="margin-bottom: 1rem; font-family: var(--font-serif)">
+          Boston Family Days
+        </h3>
+        <p style="opacity: 0.8; margin-bottom: 1.5rem">
+          Making Boston's cultural institutions accessible to all school-aged
+          children and their families.
+        </p>
+        <div>
+          <span class="tag">City of Boston</span>
+          <span class="tag">Family Access</span>
+          <span class="tag">Cultural Programs</span>
+          <span class="tag">Community Initiative</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
 </html>
