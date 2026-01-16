@@ -65,16 +65,18 @@
 }
 
 .equity-card-body ul {
-  list-style: disc inside;
-  padding-left: 0.5rem;
+  list-style: disc;
+  margin-left: 1.2em;
+  padding-left: 0;
 }
 .equity-card-body ul li {
   margin-bottom: 0.7rem;
   line-height: 1.6;
 }
 .equity-card-body ol {
-  list-style: decimal inside;
-  padding-left: 0.5rem;
+  list-style: decimal;
+  margin-left: 1.2em;
+  padding-left: 0;
 }
 .equity-card-body ol li {
   margin-bottom: 0.7rem;
