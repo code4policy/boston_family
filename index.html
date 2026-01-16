@@ -206,7 +206,7 @@
           <div class="workflow-steps">
               <div class="workflow-step accordion-step" data-step="2">
                 <div class="step-header">
-                  <div class="step-title">Running the Lottery System on Google Apps Script</div>
+                  <div class="step-title">Setting up the workflow</div>
                   <span class="step-toggle-icon" aria-label="toggle">&#9660;</span>
                 </div>
                 <div class="step-content">
@@ -215,22 +215,25 @@
                       <div class="step-header">
                         <span class="step-indicator">1</span>
                         <div class="step-description">
-                          <strong>Step 1: Paste the Submittable CSV into Google Sheets under the "Applications" sheet.</strong>
+                          <strong>Step 1: Make a copy of the file 'Boston Family Days Lottery System'</strong>
                         </div>
                       </div>
                       <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/W1.jpeg" alt="Step 1 Workflow Screenshot" />
+                        </div>
                       </div>
                     </div>
                     <div class="workflow-step accordion-step" data-step="2.2">
                       <div class="step-header">
                         <span class="step-indicator">2</span>
                         <div class="step-description">
-                          <strong>Step 2: Go to the "Firebase Validation" tab and select "Application → Validate IDs and Consolidate".</strong>
+                          <strong>Step 2: Under Extensions on the Menu Bar, click 'App Script'. A new browser tab will open with the Google Apps Script editor. If you see a dialog asking for permissions, click OK or Continue to proceed.</strong>
                         </div>
                       </div>
                       <div class="step-content">
                         <div class="step-screenshot">
-                          <img src="images/S2L.png" alt="Step 2 Screenshot" />
+                          <img src="images/W2.jpeg" alt="Step 2 Screenshot" />
                         </div>
                       </div>
                     </div>
@@ -238,12 +241,12 @@
                       <div class="step-header">
                         <span class="step-indicator">3</span>
                         <div class="step-description">
-                          <strong>Step 3: Go to the "Lottery" tab and click on "1) make Config," which extracts events from the submission and creates a Config sheet</strong>
+                          <strong>Step 3: Click on Settings (gear icon) in the left sidebar to open the Project Settings page.</strong>
                         </div>
                       </div>
                       <div class="step-content">
                         <div class="step-screenshot">
-                          <img src="images/S3L.png" alt="Step 3 Screenshot" />
+                          <img src="images/W3.jpeg" alt="Step 3 Screenshot" />
                         </div>
                       </div>
                     </div>
@@ -251,12 +254,12 @@
                       <div class="step-header">
                         <span class="step-indicator">4</span>
                         <div class="step-description">
-                          <strong>Step 4: Manually input the number of available tickets per performance and the signup links that will be sent to each winner</strong>
+                          <strong>Step 4: Scroll down on the Project Settings page until you see the Script properties section. Click the Add script property button. You'll need to click this button 3 times to add all the required properties.</strong>
                         </div>
                       </div>
                       <div class="step-content">
                         <div class="step-screenshot">
-                          <img src="images/S4L.png" alt="Step 4 Screenshot" />
+                          <img src="images/W4.jpeg" alt="Step 4 Screenshot" />
                         </div>
                       </div>
                     </div>
@@ -264,38 +267,12 @@
                       <div class="step-header">
                         <span class="step-indicator">5</span>
                         <div class="step-description">
-                          <strong>Step 5: Under the Lottery tab, click on "2) Lottery (weighted by pastWins)" to run the lottery system with registrants' first choices.</strong>
+                          <strong>Step 5: Fill in the Property and Value text boxes with information from Firebase and Google Console and click 'Save script properties' button.</strong>
                         </div>
                       </div>
                       <div class="step-content">
                         <div class="step-screenshot">
-                          <img src="images/S5L.png" alt="Step 5 Screenshot" />
-                        </div>
-                      </div>
-                    </div>
-                    <div class="workflow-step accordion-step" data-step="2.6">
-                      <div class="step-header">
-                        <span class="step-indicator">6</span>
-                        <div class="step-description">
-                          <strong>Step 6: *For the demonstration/testing, please replace the top 1-2 emails with your own.*</strong>
-                        </div>
-                      </div>
-                      <div class="step-content">
-                        <div class="step-screenshot">
-                          <img src="images/S6L.png" alt="Step 6 Screenshot" />
-                        </div>
-                      </div>
-                    </div>
-                    <div class="workflow-step accordion-step" data-step="2.7">
-                      <div class="step-header">
-                        <span class="step-indicator">7</span>
-                        <div class="step-description">
-                          <strong>Step 7: Click on "3) Send Emails to Winners" to automatically send notification emails to winners with the signup link attached.</strong>
-                        </div>
-                      </div>
-                      <div class="step-content">
-                        <div class="step-screenshot">
-                          <img src="images/S7L.png" alt="Step 7 Screenshot" />
+                          <img src="images/W5.jpeg" alt="Step 5 Screenshot" />
                         </div>
                       </div>
                     </div>
@@ -305,6 +282,177 @@
               </div>
             </div>
           </div>
+
+          <div style="height:2.5rem;"></div>
+
+          <div class="workflow-steps">
+              <div class="workflow-step accordion-step" data-step="3">
+                <div class="step-header">
+                  <div class="step-title">Running the Lottery System on Google Apps Script</div>
+                  <span class="step-toggle-icon" aria-label="toggle">&#9660;</span>
+                </div>
+                <div class="step-content">
+                  <div class="workflow-steps" style="max-height: 500px; overflow-y: auto;">
+                    <div class="workflow-step accordion-step active" data-step="3.1">
+                      <div class="step-header">
+                        <span class="step-indicator">1</span>
+                        <div class="step-description">
+                          <strong>Step 1: Paste the Submittable CSV into Google Sheets under the "Applications" sheet.</strong><br><em>*For the demonstration/testing, we copied the data from the datasheet shared with us in the external channel.*</em>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A1.jpeg" alt="Step 1 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.2">
+                      <div class="step-header">
+                        <span class="step-indicator">2</span>
+                        <div class="step-description">
+                          <strong>Step 2: Go to the Workflow menu (in the top menu bar) and select 'Step 1: Validate IDs & Build joined_families'. The script will create a new sheet called joined_families with families that have validated IDs, and a NOT_FOUND sheet with invalid or unmatched Family IDs.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A2.jpeg" alt="Step 2 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.3">
+                      <div class="step-header">
+                        <span class="step-indicator">3</span>
+                        <div class="step-description">
+                          <strong>Step 3: Click OK when the completion message appears.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A3.jpeg" alt="Step 3 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.4">
+                      <div class="step-header">
+                        <span class="step-indicator">4</span>
+                        <div class="step-description">
+                          <strong>Step 4: Switch to the NOT_FOUND sheet and review each family ID that couldn't be validated automatically. For each row:</strong>
+                          <ul>
+                            <li>Manually look up the correct Family ID in your Family Directory</li>
+                            <li>Replace the current ID with the correct one</li>
+                            <li>Check the checkbox in Column A to mark it as verified</li>
+                          </ul>
+                          <strong>Example: If you see Family ID 123 but the correct ID is 456, replace 123 with 456, then tick the checkbox.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A4.jpeg" alt="Step 4 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.5">
+                      <div class="step-header">
+                        <span class="step-indicator">5</span>
+                        <div class="step-description">
+                          <strong>Step 5: Return to the Workflow menu and select 'Step 1b: NOT_FOUND → Add checked rows to joined_families'. This will move all the manually verified IDs from the NOT_FOUND sheet into the joined_families sheet.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A5.jpeg" alt="Step 5 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.6">
+                      <div class="step-header">
+                        <span class="step-indicator">6</span>
+                        <div class="step-description">
+                          <strong>Step 6: Go to the Workflow menu and select 'Step 2: Build Config (Events)'. The system will extract all unique events from the submissions and create a Config sheet.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A6.jpeg" alt="Step 6 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.7">
+                      <div class="step-header">
+                        <span class="step-indicator">7</span>
+                        <div class="step-description">
+                          <strong>Step 7: Open the Config sheet and manually input the following for each event/performance:</strong>
+                          <ul>
+                            <li>Number of available tickets per performance</li>
+                            <li>Signup links that will be sent to each winner for ticket reservation</li>
+                          </ul>
+                          <strong>Example: For the matinee performance, enter 5 tickets available and paste the signup link.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A7.jpeg" alt="Step 7 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.8">
+                      <div class="step-header">
+                        <span class="step-indicator">8</span>
+                        <div class="step-description">
+                          <strong>Step 8: Go to the Workflow menu and select 'Step 3: Run Lottery (Weighted)'. This will process registrants' first-choice preferences, weight them based on past wins and equity factors, and create a new LotteryResults sheet with winners per performance.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A8.jpeg" alt="Step 8 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.9">
+                      <div class="step-header">
+                        <span class="step-indicator">9</span>
+                        <div class="step-description">
+                          <strong>Step 9: </strong><em style="color: red;">Important: Before running this step for testing, prepare your email text in the Email_Settings sheet.</em><strong> Go to the Workflow menu and select 'Step 4: Send Winner Emails'. The system will automatically send notification emails to all winners with their unique signup link attached.</strong><br><em>*For the demonstration/testing, please replace the top 1-2 emails with your own.*</em>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A9.jpeg" alt="Step 9 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.10">
+                      <div class="step-header">
+                        <span class="step-indicator">10</span>
+                        <div class="step-description">
+                          <strong>Step 10: Go to the Workflow menu and select 'Step 5: Build Rejection List'. This creates a comprehensive list of all applicants who did not win the lottery, including details.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A10.jpeg" alt="Step 10 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="workflow-step accordion-step" data-step="3.11">
+                      <div class="step-header">
+                        <span class="step-indicator">11</span>
+                        <div class="step-description">
+                          <strong>Step 11: Go to the Workflow menu and select 'Step 6: Send Rejection Emails (Daily Batch)'. This step automatically sends rejection emails in batches over multiple days to avoid hitting Gmail's daily sending limits. The system will track which emails have been sent and automatically continue where it left off if you need to run this step multiple times.</strong>
+                        </div>
+                      </div>
+                      <div class="step-content">
+                        <div class="step-screenshot">
+                          <img src="images/A11.jpeg" alt="Step 11 Screenshot" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <button class="done-btn">Done</button>
+                </div>
+              </div>
+            </div>
+
         </section>
 
         <section id="equity" class="section tab-panel">
