@@ -781,12 +781,12 @@ h4 {
 
 /* Highlight Box */
   .highlight-box {
-    background: none;
-    border: none;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+    border-left: 4px solid var(--color-secondary);
     padding: 2rem;
-    border-radius: 0;
+    border-radius: 15px;
     margin: 2rem 0;
-}
+  }
 
 .highlight-title {
   font-weight: 700;
