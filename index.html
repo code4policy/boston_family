@@ -458,103 +458,45 @@
                         reservation
                       </li>
                     </ul>
-                    <strong
-                      >Example: For the matinee performance, enter 5 tickets
-                      available and paste the signup link.</strong
-                    >
-                  </div>
-                </div>
-                <div class="step-content">
-                  <div class="step-screenshot">
-                    <img src="images/A7.jpeg" alt="Step 7 Screenshot" />
-                  </div>
-                </div>
-              </div>
-              <div class="workflow-step accordion-step" data-step="3.8">
-                <div class="step-header">
-                  <span class="step-indicator">8</span>
-                  <div class="step-description">
-                    <strong
-                      >Step 8: Go to the Workflow menu and select 'Step 3: Run
-                      Lottery (Weighted)'. This will process registrants'
-                      first-choice preferences, weight them based on past wins
-                      and equity factors, and create a new LotteryResults sheet
-                      with winners per performance.</strong
-                    >
-                  </div>
-                </div>
-                <div class="step-content">
-                  <div class="step-screenshot">
-                    <img src="images/A8.jpeg" alt="Step 8 Screenshot" />
-                  </div>
-                </div>
-              </div>
-              <div class="workflow-step accordion-step" data-step="3.9">
-                <div class="step-header">
-                  <span class="step-indicator">9</span>
-                  <div class="step-description">
-                    <strong>Step 9: </strong
-                    ><em style="color: red"
-                      >Important: Before running this step for testing, prepare
-                      your email text in the Email_Settings sheet.</em
-                    ><strong>
-                      Go to the Workflow menu and select 'Step 4: Send Winner
-                      Emails'. The system will automatically send notification
-                      emails to all winners with their unique signup link
-                      attached.</strong
-                    ><br /><em
-                      >*For the demonstration/testing, please replace the top
-                      1-2 emails with your own.*</em
-                    >
-                  </div>
-                </div>
-                <div class="step-content">
-                  <div class="step-screenshot">
-                    <img src="images/A9.jpeg" alt="Step 9 Screenshot" />
-                  </div>
-                </div>
-              </div>
-              <div class="workflow-step accordion-step" data-step="3.10">
-                <div class="step-header">
-                  <span class="step-indicator">10</span>
-                  <div class="step-description">
-                    <strong
-                      >Step 10: Go to the Workflow menu and select 'Step 5:
-                      Build Rejection List'. This creates a comprehensive list
-                      of all applicants who did not win the lottery, including
-                      details.</strong
-                    >
-                  </div>
-                </div>
-                <div class="step-content">
-                  <div class="step-screenshot">
-                    <img src="images/A10.jpeg" alt="Step 10 Screenshot" />
-                  </div>
-                </div>
-              </div>
-              <div class="workflow-step accordion-step" data-step="3.11">
-                <div class="step-header">
-                  <span class="step-indicator">11</span>
-                  <div class="step-description">
-                    <strong
-                      >Step 11: Go to the Workflow menu and select 'Step 6: Send
-                      Rejection Emails (Daily Batch)'. This step automatically
-                      sends rejection emails in batches over multiple days to
-                      avoid hitting Gmail's daily sending limits. The system
-                      will track which emails have been sent and automatically
-                      continue where it left off if you need to run this step
-                      multiple times.</strong
-                    >
-                  </div>
-                </div>
-                <div class="step-content">
-                  <div class="step-screenshot">
-                    <img src="images/A11.jpeg" alt="Step 11 Screenshot" />
-                  </div>
-                </div>
+
+                    <div style="margin-top:0.7em;color:#444;font-size:0.98em;">
+                      Each time a registrant wins the lottery, their chances of winning again decrease.
+                    </div>
+                  </li>
+                </ol>
               </div>
             </div>
-            <button class="done-btn">Done</button>
+
+            <div class="equity-card">
+              <div class="equity-card-title equity-formula">Best practices for transparency</div>
+              <div class="equity-card-body">
+                <ol>
+                  <li>
+                    <strong>Communicate the basis for equity weighting:</strong> Public users should be informed that the system uses the rigorous and peer-reviewed Child Opportunity Index (COI).<br>
+                    The COI is a project housed in Boston University's School of Social Work: Institute for Equity in Child Opportunity & Healthy Development. <a href="https://www.diversitydatakids.org/" target="_blank" class="external-link">Child Opportunity Index page</a>.<br>
+                    Share the map visualization to indicate how the system considers the level of access for a user's neighborhood.
+                  </li>
+                  <li>
+                    <strong>Include a specific scenario:</strong> Make the weighting system more intuitive for users by providing a concrete example.<br>
+                    <em>E.g., A user from a "very high" access neighborhood with one past win has one-third the likelihood of being selected compared to a first-time user from a "very low" neighborhood.</em>
+                  </li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="equity-card">
+              <div class="equity-card-title equity-limit">Considerations and limitations</div>
+              <div class="equity-card-body">
+                <ol>
+                  <li>
+                    <strong>Zipcodes vs. census tract:</strong> Some zipcodes contain high variability in opportunity. Census tracts map more cleanly to differences in opportunity access, but zipcodes map more cleanly to registrations. In the long run, it is worth considering switching to census tracts.
+                  </li>
+                  <li>
+                    <strong>COI selection:</strong> There are different types of COI: Overall Child Opportunity, Education, Health and Environment, and Social and Economic. We recommend choosing Overall Child Opportunity to consider child opportunity access comprehensively.
+                  </li>
+                </ol>
+              </div>
+
           </div>
         </div>
       </div>
