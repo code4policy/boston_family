@@ -317,6 +317,7 @@
             <div class="equity-card">
               <div class="equity-card-title equity-approach">Equity approach</div>
               <div class="equity-card-body">
+                <p style="margin-bottom: 0.7em;"><em>A combined weighting based on both of the following factors:</em></p>
                 <ol>
                   <li><strong>Past wins:</strong> The number of times a registrant has won a ticket in a previous cycle.</li>
                   <li><strong>Opportunity level:</strong> The level of children's access to opportunity linked to the registrant's zipcode, based on the 2023 Child Opportunity Index.</li>
@@ -348,7 +349,11 @@
               <div class="equity-card-title equity-formula">Calculation formula</div>
               <div class="equity-card-body">
                 <ol>
-                  <li><strong>Child Opportunity Index (COI) data (version 3.0, published in 2025):</strong> The 2023 Child Opportunity Index dataset includes zipcode or census tract-level classification of children's access to opportunity. To implement this approach, use the <code>c5_COI_met</code> data variable, which compares each zipcode with Boston-Cambridge-Newton, MA-NH. Select the 2023 data. Each zipcode is classified as having very low, low, moderate, high, or very high child access to opportunity. <a href="https://www.diversitydatakids.org/maps/#/explorer/zips/0/23/13,18,23//x/c/m/5.1.1/42.561/-71.335/8.03/" target="_blank" class="external-link">Map</a></li>
+                  <li><strong>Child Opportunity Index (COI) data (version 3.0, published in 2025):</strong> The 2023 Child Opportunity Index dataset includes zipcode or census tract-level classification of children's access to opportunity. To implement this approach, use the <code>c5_COI_met</code> data variable, which compares each zipcode with Boston-Cambridge-Newton, MA-NH. Select the 2023 data. Each zipcode is classified as having very low, low, moderate, high, or very high child access to opportunity.</li>
+                  <div style="margin:2.5rem 0 1.2rem 0;text-align:center;">
+                    <img src="images/ddk-explorer-capture.png" alt="Child Opportunity Index Explorer Screenshot" style="max-width:100%;border-radius:12px;box-shadow:0 4px 24px rgba(10,37,64,0.13);">
+                    <div style="font-size:0.98rem;color:#666;margin-top:0.5rem;">Source: DiversityDataKids</div>
+                  </div>
                   <li><strong>Weight formula for Child Opportunity Index (COI):</strong> Current presets per neighborhood level:
                     <ul>
                       <li>Very low = 1</li>
