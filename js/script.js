@@ -19,13 +19,20 @@ function initializeIntersectionObserver() {
     });
   }, observerOptions);
 
-  // Observe all sections
-  const sections = document.querySelectorAll(".section");
+  // Observe all sections (but exclude tab-panel sections to avoid conflicts)
+  const sections = document.querySelectorAll(".section:not(.tab-panel)");
   sections.forEach((section) => {
     section.style.opacity = "0";
     section.style.transform = "translateY(30px)";
     section.style.transition = "opacity 0.8s ease-out, transform 0.8s ease-out";
     observer.observe(section);
+  });
+
+  // Ensure tab-panels are not affected by intersection observer
+  const tabPanels = document.querySelectorAll(".tab-panel");
+  tabPanels.forEach((panel) => {
+    panel.style.opacity = "1";
+    panel.style.transform = "none";
   });
 
   // Observe cards
@@ -40,29 +47,19 @@ function initializeIntersectionObserver() {
   });
 }
 
-// Initialize tabs functionality
+// Initialize tabs functionality - set active state based on current page
 function initializeTabs() {
   const tabButtons = document.querySelectorAll(".tab-btn");
-  const tabPanels = document.querySelectorAll(".tab-panel");
+  const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
+  // Set active state based on current page
   tabButtons.forEach((button) => {
-    button.addEventListener("click", function () {
-      const targetTab = this.getAttribute("data-tab");
-
-      // Remove active class from all buttons and panels
-      tabButtons.forEach((btn) => btn.classList.remove("active"));
-      tabPanels.forEach((panel) => panel.classList.remove("active"));
-
-      // Add active class to clicked button and corresponding panel
-      this.classList.add("active");
-      const targetPanel = document.getElementById(targetTab);
-      if (targetPanel) {
-        targetPanel.classList.add("active");
-
-        // Scroll to top of the page to show the header
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }
-    });
+    const href = button.getAttribute("href");
+    if (href === currentPage || (currentPage === "" && href === "index.html")) {
+      button.classList.add("active");
+    } else {
+      button.classList.remove("active");
+    }
   });
 }
 

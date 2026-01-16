@@ -2,7 +2,7 @@
   background: #fcfcfa;
   border-radius: 18px;
   margin-bottom: 2.5rem;
-  box-shadow: 0 6px 24px rgba(10,37,64,0.06);
+  box-shadow: 0 6px 24px rgba(10, 37, 64, 0.06);
   border-top: none;
   padding: 0;
   transition: box-shadow 0.2s;
@@ -88,7 +88,8 @@
 }
 
 @media (max-width: 700px) {
-  .equity-card-title, .equity-card-body {
+  .equity-card-title,
+  .equity-card-body {
     padding-left: 1rem;
     padding-right: 1rem;
   }
@@ -113,7 +114,7 @@
   margin-bottom: 0.75rem;
   font-family: var(--font-serif);
   letter-spacing: 0.01em;
-  text-shadow: 0 2px 8px rgba(212,30,47,0.07);
+  text-shadow: 0 2px 8px rgba(212, 30, 47, 0.07);
   display: flex;
   align-items: center;
   gap: 0.5em;
@@ -127,7 +128,7 @@
   background: linear-gradient(135deg, var(--color-accent) 60%, #f7b2b2 100%);
   border-radius: 50%;
   margin-right: 0.5em;
-  box-shadow: 0 2px 8px rgba(212,30,47,0.12);
+  box-shadow: 0 2px 8px rgba(212, 30, 47, 0.12);
 }
 
 .equity-section-subsection {
@@ -135,13 +136,15 @@
   border-radius: 16px;
   padding: 1.5rem 1.75rem;
   margin-bottom: 1.7rem;
-  box-shadow: 0 6px 24px rgba(212,30,47,0.07), 0 1.5px 6px rgba(10,37,64,0.04);
+  box-shadow: 0 6px 24px rgba(212, 30, 47, 0.07),
+    0 1.5px 6px rgba(10, 37, 64, 0.04);
   border-left: 5px solid var(--color-accent);
   transition: box-shadow 0.2s;
 }
 
 .equity-section-subsection:hover {
-  box-shadow: 0 12px 32px rgba(212,30,47,0.13), 0 2px 8px rgba(10,37,64,0.07);
+  box-shadow: 0 12px 32px rgba(212, 30, 47, 0.13),
+    0 2px 8px rgba(10, 37, 64, 0.07);
 }
 :root {
   --color-primary: #0a2540;
@@ -409,6 +412,8 @@ h1 {
   margin-bottom: -2px;
   font-family: var(--font-sans);
   white-space: nowrap;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .tab-btn:hover {
@@ -427,12 +432,14 @@ h1 {
 }
 
 .tab-panel {
-  display: none;
+  display: none !important;
   animation: fadeIn 0.3s ease-in;
+  opacity: 1 !important;
+  transform: none !important;
 }
 
 .tab-panel.active {
-  display: block;
+  display: block !important;
 }
 
 @keyframes fadeIn {
@@ -447,9 +454,14 @@ h1 {
 }
 
 /* Sections */
-.section {
+.section:not(.tab-panel) {
   margin-bottom: 5rem;
   animation: fadeInUp 1s ease-out;
+}
+
+.tab-panel.section {
+  margin-bottom: 0;
+  animation: none;
 }
 
 .section-header {
@@ -581,9 +593,10 @@ h4 {
 
 /* Workflow Steps */
 .workflow-steps {
-  position: relative
+  position: relative;
   padding-left: 0;
   width: 100%;
+  max-width: 100%;
 }
 
 .workflow-step {
@@ -596,22 +609,21 @@ h4 {
   border-left: none;
   transition: all 0.3s ease;
   overflow: hidden;
-  max-width: 1500px;
   width: 100%;
-  margin-left: auto;
-  margin-right: auto;
 }
 
-.workflow-step.accordion-step {
-  }
-
-  /* Only add the red border to nested workflow-step accordions (not the top-level ones in the main cards) */
-  .card > .workflow-steps > .workflow-step.accordion-step {
-    border-left: none;
-  }
-  .workflow-step.accordion-step .workflow-steps > .workflow-step.accordion-step {
-    border-left: 4px solid var(--color-secondary);
+/* Only add the red border to nested workflow-step accordions (not the top-level ones in the main cards) */
+.card > .workflow-steps > .workflow-step.accordion-step {
+  border-left: none;
+}
+.workflow-step.accordion-step .workflow-steps > .workflow-step.accordion-step {
+  border-left: 4px solid var(--color-secondary);
   padding: 0;
+}
+
+/* Ensure data-step="3" section doesn't exceed container width */
+.workflow-step.accordion-step[data-step="3"] {
+  max-width: 100%;
 }
 
 .workflow-step.accordion-step .step-header {
@@ -782,13 +794,13 @@ h4 {
 }
 
 /* Highlight Box */
-  .highlight-box {
-    background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
-    border-left: 4px solid var(--color-secondary);
-    padding: 2rem;
-    border-radius: 15px;
-    margin: 2rem 0;
-  }
+.highlight-box {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+  border-left: 4px solid var(--color-secondary);
+  padding: 2rem;
+  border-radius: 15px;
+  margin: 2rem 0;
+}
 
 .highlight-title {
   font-weight: 700;
@@ -848,7 +860,6 @@ ul li {
   margin-bottom: 0.75rem;
   line-height: 1.6;
 }
-
 
 /* Video Placeholder */
 .video-placeholder {
